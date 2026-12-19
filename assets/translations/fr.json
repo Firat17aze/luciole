@@ -1497,6 +1497,8 @@
       "truncated": "Tronqué"
     },
     "tooltip": {
+      "bytes": "{count} octet",
+      "bytes-plural": "{count} octets",
       "metadata-unavailable": "Métadonnées indisponibles",
       "source-changed": "Cet élément a changé",
       "status": "État",
