@@ -368,6 +368,10 @@ void SettingsDialog::addViewsPage() {
   addBool(
       P::SelectionGutters, i18n::tr("settings.selection-gutters.label"), i18n::tr("settings.selection-gutters.hint")
   );
+  addBool(
+      P::ThumbnailCheckerboard, i18n::tr("settings.thumbnail-checkerboard.label"),
+      i18n::tr("settings.thumbnail-checkerboard.hint")
+  );
   card(i18n::tr("settings.card.dates-times"));
   addChoice(
       P::DateFormat, i18n::tr("settings.date-format.label"),

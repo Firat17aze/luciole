@@ -152,6 +152,7 @@ namespace {
       m_iconSize = iconSize;
       m_icon->setIconSize(m_iconSize);
       m_icon->setEmblems(presentation.showEmblems && entry.symlink, presentation.showEmblems && readOnly);
+      m_icon->setCheckerboard(presentation.thumbnailCheckerboard);
       m_name->setText(tree.status.empty() ? entry.displayName() : entry.displayName() + " · " + tree.status);
       m_name->setEllipsize(
           presentation.filenameTruncation == luciole::FilenameTruncation::Middle ? TextEllipsize::Middle
@@ -330,6 +331,7 @@ namespace {
       m_icon->setIconSize(iconSize);
       m_icon->bindFile(entry, itemContent(chosen, hover, ColorRole::OnSurface), refreshing);
       m_icon->setEmblems(presentation.showEmblems && entry.symlink, presentation.showEmblems && readOnly);
+      m_icon->setCheckerboard(presentation.thumbnailCheckerboard);
       const std::array captionText{
           presentation.captions.size ? fileSize(entry) : std::string{},
           presentation.captions.type ? std::string(typeLabel) : std::string{},

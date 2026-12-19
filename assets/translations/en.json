@@ -2256,6 +2256,10 @@
       "hint": "For example: foot or kitty. Leave empty to use $TERMINAL, then automatic discovery.",
       "label": "Terminal Command"
     },
+    "thumbnail-checkerboard": {
+      "hint": "Show a checkerboard behind transparent areas of thumbnails",
+      "label": "Transparency Checkerboard"
+    },
     "thumbnail-size-limit": {
       "hint": "Larger files get no thumbnail; video and audio are not limited",
       "label": "Thumbnail Source Size Limit"
