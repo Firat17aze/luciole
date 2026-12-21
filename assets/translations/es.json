@@ -2563,7 +2563,7 @@
     },
     "search": {
       "in-progress": "Buscando…",
-      "no-match": "¿No hay archivos ni carpetas que coincidan con «{query}».",
+      "no-match": "No hay archivos ni carpetas que coincidan con «{query}».",
       "no-results": "Sin resultados",
       "results": "{count} resultado",
       "results-plural": "{count} resultados",
